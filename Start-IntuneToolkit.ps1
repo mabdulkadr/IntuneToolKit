@@ -1,4 +1,7 @@
 <#
+.TITLE
+    Start-IntuneToolkit
+
 .SYNOPSIS
     Pointer for the Intune & Entra ID Admin Toolkit.
 
@@ -8,9 +11,36 @@
     Intune-Scripts for Intune work and Microsoft365-Scripts for Entra ID work.
     Running this file prints where to find them and opens the local README.
 
+.TAGS
+    Intune,EntraID,Tools,Pointer
+
+.PLATFORM
+    Windows
+
+.PERMISSIONS
+    None (prints repository links and opens the local README).
+
+.AUTHOR
+    Mohammad Abdelkader Omar
+
+.VERSION
+    1.0
+
+.CHANGELOG
+    1.0 - Initial release.
+
+.LASTUPDATE
+    2026-11-29
+
 .EXAMPLE
     .\Start-IntuneToolkit.ps1
+
+.NOTES
+    Intune work:   https://github.com/mabdulkadr/Intune-Scripts
+    Entra ID work: https://github.com/mabdulkadr/Microsoft365-Scripts
 #>
+
+#Requires -Version 5.1
 
 [CmdletBinding()]
 param()
