@@ -2,43 +2,59 @@
 
 # 🛡️ Intune & Entra ID Admin Toolkit
 
-**Consolidated catalog — the scripts now live in canonical repositories**
+**Catalog of Intune and Entra ID scripts — the scripts now live in canonical repositories**
 
-[![Mode](https://img.shields.io/badge/Mode-CLI-334155?style=for-the-badge)](#-where-scripts-live)
 [![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-5391FE?style=for-the-badge&logo=powershell&logoColor=white)](https://learn.microsoft.com/en-us/powershell/)
-[![Intune](https://img.shields.io/badge/Intune-Graph%20API-0078D4?style=for-the-badge)](#-moved-scripts)
+[![Platform](https://img.shields.io/badge/Platform-Windows-0F172A?style=for-the-badge)](#️-requirements)
+[![Intune](https://img.shields.io/badge/Intune-Graph%20API-0078D4?style=for-the-badge)](#-index)
 [![License](https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge)](#-license)
-[![Version](https://img.shields.io/badge/Version-2.0.0-334155?style=for-the-badge)](#-overview)
-
-[Overview](#overview) • [Where scripts live](#-where-scripts-live) • [Moved scripts](#-moved-scripts) • [Legacy launcher](#️-legacy-launcher) • [License](#-license)
 
 </div>
 
 ---
 
-# 📖 Overview
+## 📋 Overview
 
-**IntuneToolKit has been consolidated.** Scripting effort is now maintained in two canonical repositories, and the duplicate copies that used to sit at the root of this repository have been removed.
+**IntuneToolKit has been consolidated.** The scripts are now maintained in two canonical repositories, and the duplicate copies that used to sit at the root of this repository have been removed.
 
 - **Intune** reporting, compliance, device operations, and bulk actions → [Intune-Scripts](https://github.com/mabdulkadr/Intune-Scripts)
 - **Entra ID / Microsoft 365** identity, licensing, groups, guest lifecycle, and mailbox reporting → [Microsoft365-Scripts](https://github.com/mabdulkadr/Microsoft365-Scripts)
 
-For every removed script there is a `<ScriptName>.README.md` pointer in this repository with its exact canonical path. This repository no longer ships runnable scripts; use the canonical repositories below.
+For every removed script there is a `<ScriptName>.README.md` pointer file in this repository with its exact canonical path. This repository no longer ships runnable scripts (except the legacy launcher below); use the canonical repositories.
 
----
+## ✨ Features
 
-# 📍 Where scripts live
+- One catalog that maps every former IntuneToolKit script to its current canonical location
+- Pointer README files in this repository, one per moved script, so old links keep working
+- Clear split by domain: Intune scripts in Intune-Scripts, Entra ID and Microsoft 365 scripts in Microsoft365-Scripts
+
+## ⚙️ Requirements
+
+This repository is a catalog. The requirements, Microsoft Graph permissions, parameters, and export behavior of each script are documented in its canonical repository (see the [Index](#-index)).
+
+## 🚀 Installation
+
+No installation is needed for the catalog. Clone the canonical repository that holds the script you need:
+
+```powershell
+git clone https://github.com/mabdulkadr/Intune-Scripts.git
+git clone https://github.com/mabdulkadr/Microsoft365-Scripts.git
+```
+
+## 💻 Usage
+
+Find the script in the [Index](#-index) below, open its pointer file (`<ScriptName>.README.md`) in this repository or follow the canonical path directly, and then use the script from its canonical repository.
+
+## 📚 Index
+
+### Where scripts live
 
 | Domain | Canonical repository |
 | ------ | -------------------- |
 | Intune reporting, compliance, device operations, bulk actions | [github.com/mabdulkadr/Intune-Scripts](https://github.com/mabdulkadr/Intune-Scripts) |
 | Entra ID / M365 identity, licensing, groups, guests, mailboxes | [github.com/mabdulkadr/Microsoft365-Scripts](https://github.com/mabdulkadr/Microsoft365-Scripts) |
 
----
-
-# 📦 Moved scripts
-
-## Intune scripts → Intune-Scripts (24)
+### Intune scripts → Intune-Scripts (24)
 
 | Former script in IntuneToolKit | Canonical path in Intune-Scripts |
 | ------------------------------ | -------------------------------- |
@@ -67,7 +83,7 @@ For every removed script there is a `<ScriptName>.README.md` pointer in this rep
 | `Invoke-IntuneBulkActions.ps1` | `Intune-Device-Operations/Invoke-IntuneBulkActions/Invoke-IntuneBulkActions.ps1` |
 | `Test-IntuneUpdateRingHealth.ps1` | `Intune-Reporting-Tools/Test-IntuneUpdateRingHealth/Test-IntuneUpdateRingHealth.ps1` |
 
-## Entra ID scripts → Microsoft365-Scripts (9)
+### Entra ID scripts → Microsoft365-Scripts (9)
 
 | Former script in IntuneToolKit | Canonical path in Microsoft365-Scripts |
 | ------------------------------ | -------------------------------------- |
@@ -81,40 +97,48 @@ For every removed script there is a `<ScriptName>.README.md` pointer in this rep
 | `Get-EntraRiskyUsers.ps1` | `Get-EntraRiskyUsers/Get-EntraRiskyUsers.ps1` |
 | `Get-EntraSignInReport.ps1` | `Get-EntraSignInReport/Get-EntraSignInReport.ps1` |
 
-Requirements, Graph permissions, parameters, and export behavior for each script are documented in the canonical repository.
-
----
-
-# ⚠️ Legacy launcher
+## ⚠️ Legacy Launcher
 
 `Start-IntuneToolkit.ps1` is the only runnable PowerShell file left in this repository. Its menu still references the scripts listed above, so selecting those entries will report that the script is not found. It has been left in place unchanged pending an owner decision on whether to update or remove it. Use the canonical repositories for all tooling.
 
----
+## 🛡️ Safety
+
+This catalog ships no runnable tooling of its own (except the legacy launcher above). Safety guidance for each script lives in its canonical repository.
+
+## 📊 Logging & Exit Codes
+
+Not applicable — this repository is a documentation catalog.
+
+## 📜 Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for the full release history.
+
+## 🤝 Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to propose changes.
+
+## 📄 License
+
+This project is licensed under the [MIT License](LICENSE).
 
 ## 👤 Author
 
-**Mohammad Abdelkader Omar**  
-GitHub: [@mabdulkadr](https://github.com/mabdulkadr)  
+**Mohammad Abdelkader Omar**
+GitHub: [@mabdulkadr](https://github.com/mabdulkadr)
 Website: [momar.tech](https://momar.tech)
+Tool page: [Intune ToolKit on momar.tech](https://www.momar.tech/)
+
+## ⚠️ Disclaimer
+
+This catalog is provided as-is with no warranty of any kind. The authors assume no liability for any damage or data loss resulting from its use.
 
 ---
 
-## 📜 License
-
-This project is licensed under the [MIT License](https://opensource.org/licenses/MIT).
-
----
-
-## ⚠ Disclaimer
-
-This skill and every script it generates are provided as-is with no warranty of any kind. Test generated tools in a staging environment before deploying to production. The authors assume no liability for any damage or data loss resulting from their use.
-
----
 <div align="center">
 
-⭐ **If this skill saves you time, star the repo — it helps others find it.**
+⭐ **If this catalog saves you time, star the repo — it helps others find it.**
 
-[Report an Issue](../../issues) · [momar.tech](https://momar.tech)
+[Report an Issue](https://github.com/mabdulkadr/IntuneToolKit/issues) · [momar.tech](https://momar.tech)
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/mabdulkadrx)
 
