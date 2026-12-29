@@ -4,10 +4,10 @@
 
 **Catalog of Intune and Entra ID scripts — the scripts now live in canonical repositories**
 
-[![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-5391FE?style=for-the-badge&logo=powershell&logoColor=white)](https://learn.microsoft.com/en-us/powershell/)
-[![Platform](https://img.shields.io/badge/Platform-Windows-0F172A?style=for-the-badge)](#️-requirements)
-[![Intune](https://img.shields.io/badge/Intune-Graph%20API-0078D4?style=for-the-badge)](#-index)
-[![License](https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge)](#-license)
+[![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-5391FE?style=flat-square&logo=powershell&logoColor=white)](https://learn.microsoft.com/en-us/powershell/)
+[![Platform](https://img.shields.io/badge/Platform-Windows-0F172A?style=flat-square)](#️-requirements)
+[![Intune](https://img.shields.io/badge/Intune-Graph%20API-0078D4?style=flat-square)](#-index)
+[![License](https://img.shields.io/badge/License-MIT-F59E0B?style=flat-square)](#-license)
 
 </div>
 
@@ -117,16 +117,15 @@ See [CHANGELOG.md](CHANGELOG.md) for the full release history.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for how to propose changes.
 
-## 📄 License
-
-This project is licensed under the [MIT License](LICENSE).
-
 ## 👤 Author
 
 **Mohammad Abdelkader Omar**
 GitHub: [@mabdulkadr](https://github.com/mabdulkadr)
 Website: [momar.tech](https://momar.tech)
-Tool page: [Intune ToolKit on momar.tech](https://www.momar.tech/)
+
+## 📄 License
+
+This project is licensed under the [MIT License](LICENSE).
 
 ## ⚠️ Disclaimer
 
